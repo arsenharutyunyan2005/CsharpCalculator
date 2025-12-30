@@ -501,14 +501,18 @@ namespace WpfApp1
                     string expression = null;
                     foreach(char i in Output.Text)
                     {
-                        if (i == '√')
+                        switch (i)
                         {
-                            expression += "sqrt";
+                            case '√':
+                                expression += "sqrt";
+                                break;
+                            case '×':
+                                expression += "*";
+                                break;
+                            default:
+                                expression += i;
+                                break;
 
-                        }
-                        else
-                        {
-                            expression += i;
                         }
                     }
                     value = ob.Compute(expression);

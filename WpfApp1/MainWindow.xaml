@@ -70,7 +70,7 @@
         <Button Grid.Column="0" Grid.Row="1" Style="{StaticResource ActionBtn}" Content="C"/>
         <Button Grid.Column="1" Grid.Row="1" Style="{StaticResource ActionBtn}" Content="RM"/>
         <Button Grid.Column="2" Grid.Row="1" Style="{StaticResource ActionBtn}" Content="%"/>
-        <Button Grid.Column="3" Grid.Row="1" Style="{StaticResource ActionBtn}" Content="*"/>
+        <Button Grid.Column="3" Grid.Row="1" Style="{StaticResource ActionBtn}" Content="×"/>
 
         <Button Grid.Column="0" Grid.Row="2" Content="7"/>
         <Button Grid.Column="1" Grid.Row="2" Content="8"/>
